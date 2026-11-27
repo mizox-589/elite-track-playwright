@@ -149,9 +149,6 @@ For demo/testing purposes:
 - **HTML Reports**
 ---
 
-## 👨‍💻 Author
-Noureddine ZAROUAL
-GitHub: https://github.com/Z4R0U4L
 
 
 This project is licensed under the MIT License.
